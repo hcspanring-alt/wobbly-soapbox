@@ -1,6 +1,7 @@
 # Wobbly Soapbox
 
-Wobbly Soapbox is a content website dedicated to testing how well political rhetoric and election promises hold up against reality. 
-The site is aimed at everyday voters, students, and politically curious citizens who want a clear, no-nonsense look at political proximity to the public. 
-Instead of taking grand speeches at face value, each post examines whether a claim stands on solid ground or wobbles under scrutiny. 
-Planned content includes a 100-day check of major campaign pledges, a breakdown of popular political buzzwords versus actual legislative outcomes, and fact-checks on recent public statements.
+A Markdown-driven fact-checking website helping everyday voters verify statements and campaign promises made by elected officials and candidates.
+It organizes public claims alongside primary-source evidence, timeline updates, and transparent verification ratings so citizens can judge accountability before going to the ballot box.
+
+- [Written pitch deck](pitch-deck/pitch-deck.md)
+- [Git commands cheat sheet](misc-docs/git-cheat-sheet.md)
